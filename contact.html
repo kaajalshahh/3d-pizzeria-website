@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reserve — Forno Rosso</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <nav class="nav">
+    <a href="index.html" class="brand">Forno Rosso <span>SINCE 1994</span></a>
+    <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="menu.html">Menu</a></li>
+      <li><a href="about.html">Our Story</a></li>
+      <li><a href="contact.html" class="active">Reserve</a></li>
+    </ul>
+    <a href="contact.html" class="nav-cta">Book a table</a>
+  </nav>
+</header>
+
+<main>
+  <section style="border-top:none;">
+    <div class="wrap">
+      <p class="eyebrow">Reserve a table</p>
+      <h1 style="font-size:clamp(2.2rem,4vw,3.2rem);">Save a seat by the oven.</h1>
+      <p style="color:var(--cream-dim); max-width:50ch;">Tables of up to eight, no fee to hold. For larger parties, call us directly.</p>
+    </div>
+  </section>
+
+  <section style="border-top:none; padding-top:0;">
+    <div class="wrap contact-grid">
+      <form id="reserve-form">
+        <div class="field">
+          <label for="res-name">Name</label>
+          <input type="text" id="res-name" name="name" placeholder="Full name" required>
+        </div>
+        <div class="field">
+          <label for="res-email">Email</label>
+          <input type="email" id="res-email" name="email" placeholder="you@email.com" required>
+        </div>
+        <div class="field">
+          <label for="res-date">Date</label>
+          <input type="date" id="res-date" name="date" required>
+        </div>
+        <div class="field">
+          <label for="res-time">Time</label>
+          <select id="res-time" name="time" required>
+            <option value="">Select a time</option>
+            <option>5:30 PM</option>
+            <option>6:00 PM</option>
+            <option>6:30 PM</option>
+            <option>7:00 PM</option>
+            <option>7:30 PM</option>
+            <option>8:00 PM</option>
+            <option>8:30 PM</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="res-party">Party size</label>
+          <input type="number" id="res-party" name="party" min="1" max="8" value="2" required>
+        </div>
+        <div class="field">
+          <label for="res-notes">Notes (optional)</label>
+          <textarea id="res-notes" name="notes" placeholder="Allergies, occasion, seating preference..."></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary">Request table</button>
+        <p id="form-note" class="form-note"></p>
+      </form>
+
+      <div>
+        <div class="media" style="aspect-ratio:16/10; margin-bottom:24px;">
+          <img src="https://images.unsplash.com/photo-1744561249162-c597c1670032?auto=format&fit=crop&w=900&q=70" alt="Warm, string-lit dining room at Forno Rosso">
+        </div>
+        <ul class="info-list">
+          <li><span class="k">Address</span><span>142 Ember Lane, Portland, OR</span></li>
+          <li><span class="k">Phone</span><span>(503) 555-0142</span></li>
+          <li><span class="k">Email</span><span>tavolo@fornorosso.example</span></li>
+          <li><span class="k">Hours</span><span>Tue–Sun, 5pm – 10pm</span></li>
+          <li><span class="k">Closed</span><span>Mondays</span></li>
+        </ul>
+        <div class="card" style="margin-top:24px;">
+          <span class="tag">GOOD TO KNOW</span>
+          <h3>Walk-ins welcome</h3>
+          <p>We hold half the dining room for walk-ins every night — arrive early on weekends, the bar fills fast.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap footer-grid">
+    <span>© 1994–2026 Forno Rosso. All rights reserved.</span>
+    <span><a href="index.html">Home</a> · <a href="menu.html">Menu</a> · <a href="about.html">Our Story</a></span>
+    <span>142 Ember Lane, Portland, OR</span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
